@@ -1,0 +1,188 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 328.25904761904764 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "creaky" 
+        xmin = 0 
+        xmax = 328.25904761904764 
+        intervals: size = 18 
+        intervals [1]:
+            xmin = 0 
+            xmax = 43.82373135448778 
+            text = "" 
+        intervals [2]:
+            xmin = 43.82373135448778 
+            xmax = 44.05031150098359 
+            text = "1" 
+        intervals [3]:
+            xmin = 44.05031150098359 
+            xmax = 103.43941460843776 
+            text = "" 
+        intervals [4]:
+            xmin = 103.43941460843776 
+            xmax = 103.66379106906297 
+            text = "1" 
+        intervals [5]:
+            xmin = 103.66379106906297 
+            xmax = 105.5700464487537 
+            text = " " 
+        intervals [6]:
+            xmin = 105.5700464487537 
+            xmax = 105.8969506338273 
+            text = "1" 
+        intervals [7]:
+            xmin = 105.8969506338273 
+            xmax = 163.14025740512838 
+            text = " " 
+        intervals [8]:
+            xmin = 163.14025740512838 
+            xmax = 163.50019464404798 
+            text = "1" 
+        intervals [9]:
+            xmin = 163.50019464404798 
+            xmax = 222.47690069745386 
+            text = "" 
+        intervals [10]:
+            xmin = 222.47690069745386 
+            xmax = 222.56706559164365 
+            text = "1" 
+        intervals [11]:
+            xmin = 222.56706559164365 
+            xmax = 229.62190277524627 
+            text = "" 
+        intervals [12]:
+            xmin = 229.62190277524627 
+            xmax = 257.83458977302195 
+            text = "" 
+        intervals [13]:
+            xmin = 257.83458977302195 
+            xmax = 257.98406767649243 
+            text = "1" 
+        intervals [14]:
+            xmin = 257.98406767649243 
+            xmax = 261.78922489154127 
+            text = "" 
+        intervals [15]:
+            xmin = 261.78922489154127 
+            xmax = 261.9582008724955 
+            text = "1" 
+        intervals [16]:
+            xmin = 261.9582008724955 
+            xmax = 286.8410369594672 
+            text = "" 
+        intervals [17]:
+            xmin = 286.8410369594672 
+            xmax = 286.9363454647618 
+            text = "1" 
+        intervals [18]:
+            xmin = 286.9363454647618 
+            xmax = 328.25904761904764 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "pitch" 
+        xmin = 0 
+        xmax = 328.25904761904764 
+        intervals: size = 24 
+        intervals [1]:
+            xmin = 0 
+            xmax = 43.82373135448778 
+            text = "" 
+        intervals [2]:
+            xmin = 43.82373135448778 
+            xmax = 44.05031150098359 
+            text = "1" 
+        intervals [3]:
+            xmin = 44.05031150098359 
+            xmax = 103.43941460843776 
+            text = "" 
+        intervals [4]:
+            xmin = 103.43941460843776 
+            xmax = 103.66379106906297 
+            text = "1" 
+        intervals [5]:
+            xmin = 103.66379106906297 
+            xmax = 105.5700464487537 
+            text = " " 
+        intervals [6]:
+            xmin = 105.5700464487537 
+            xmax = 105.8969506338273 
+            text = "1" 
+        intervals [7]:
+            xmin = 105.8969506338273 
+            xmax = 163.14185743983762 
+            text = "  " 
+        intervals [8]:
+            xmin = 163.14185743983762 
+            xmax = 163.81031229949576 
+            text = "D#3" 
+        intervals [9]:
+            xmin = 163.81031229949576 
+            xmax = 164.20764560768419 
+            text = "D3" 
+        intervals [10]:
+            xmin = 164.20764560768419 
+            xmax = 164.35722991194336 
+            text = "D#3" 
+        intervals [11]:
+            xmin = 164.35722991194336 
+            xmax = 164.52434362685787 
+            text = "F3" 
+        intervals [12]:
+            xmin = 164.52434362685787 
+            xmax = 164.7907906688195 
+            text = "F3" 
+        intervals [13]:
+            xmin = 164.7907906688195 
+            xmax = 165.003480851438 
+            text = "A#3" 
+        intervals [14]:
+            xmin = 165.003480851438 
+            xmax = 165.43587298093718 
+            text = "" 
+        intervals [15]:
+            xmin = 165.43587298093718 
+            xmax = 222.47690069745386 
+            text = "" 
+        intervals [16]:
+            xmin = 222.47690069745386 
+            xmax = 222.56706559164365 
+            text = "1" 
+        intervals [17]:
+            xmin = 222.56706559164365 
+            xmax = 229.62190277524627 
+            text = "" 
+        intervals [18]:
+            xmin = 229.62190277524627 
+            xmax = 257.83458977302195 
+            text = "" 
+        intervals [19]:
+            xmin = 257.83458977302195 
+            xmax = 257.98406767649243 
+            text = "1" 
+        intervals [20]:
+            xmin = 257.98406767649243 
+            xmax = 261.78922489154127 
+            text = "" 
+        intervals [21]:
+            xmin = 261.78922489154127 
+            xmax = 261.9582008724955 
+            text = "1" 
+        intervals [22]:
+            xmin = 261.9582008724955 
+            xmax = 286.8410369594672 
+            text = "" 
+        intervals [23]:
+            xmin = 286.8410369594672 
+            xmax = 286.9363454647618 
+            text = "1" 
+        intervals [24]:
+            xmin = 286.9363454647618 
+            xmax = 328.25904761904764 
+            text = "" 

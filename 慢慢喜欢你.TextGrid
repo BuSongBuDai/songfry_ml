@@ -1,0 +1,142 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 176.44002083333334 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "creaky" 
+        xmin = 0 
+        xmax = 176.44002083333334 
+        intervals: size = 32 
+        intervals [1]:
+            xmin = 0 
+            xmax = 6.759261857862583 
+            text = "" 
+        intervals [2]:
+            xmin = 6.759261857862583 
+            xmax = 6.88245429637878 
+            text = "1" 
+        intervals [3]:
+            xmin = 6.88245429637878 
+            xmax = 6.92667722302562 
+            text = "2" 
+        intervals [4]:
+            xmin = 6.92667722302562 
+            xmax = 8.889661339723885 
+            text = "" 
+        intervals [5]:
+            xmin = 8.889661339723885 
+            xmax = 9.009694997765308 
+            text = "2" 
+        intervals [6]:
+            xmin = 9.009694997765308 
+            xmax = 10.29016357727661 
+            text = "" 
+        intervals [7]:
+            xmin = 10.29016357727661 
+            xmax = 10.42283235721713 
+            text = "2" 
+        intervals [8]:
+            xmin = 10.42283235721713 
+            xmax = 10.801886014190043 
+            text = "" 
+        intervals [9]:
+            xmin = 10.801886014190043 
+            xmax = 10.918760891756692 
+            text = "2" 
+        intervals [10]:
+            xmin = 10.918760891756692 
+            xmax = 12.106462350271821 
+            text = "" 
+        intervals [11]:
+            xmin = 12.106462350271821 
+            xmax = 12.32757698350602 
+            text = "2" 
+        intervals [12]:
+            xmin = 12.32757698350602 
+            xmax = 16.321532142993693 
+            text = "" 
+        intervals [13]:
+            xmin = 16.321532142993693 
+            xmax = 16.54264677622789 
+            text = "1" 
+        intervals [14]:
+            xmin = 16.54264677622789 
+            xmax = 18.19095690409993 
+            text = "" 
+        intervals [15]:
+            xmin = 18.19095690409993 
+            xmax = 18.282561537868386 
+            text = "2" 
+        intervals [16]:
+            xmin = 18.282561537868386 
+            xmax = 52.62795746490283 
+            text = "" 
+        intervals [17]:
+            xmin = 52.62795746490283 
+            xmax = 52.84591331766225 
+            text = "2" 
+        intervals [18]:
+            xmin = 52.84591331766225 
+            xmax = 54.52006696929263 
+            text = "" 
+        intervals [19]:
+            xmin = 54.52006696929263 
+            xmax = 54.80119843154754 
+            text = "2" 
+        intervals [20]:
+            xmin = 54.80119843154754 
+            xmax = 69.14467422414316 
+            text = "" 
+        intervals [21]:
+            xmin = 69.14467422414316 
+            xmax = 69.47002861304492 
+            text = "2" 
+        intervals [22]:
+            xmin = 69.47002861304492 
+            xmax = 73.42927867051351 
+            text = "" 
+        intervals [23]:
+            xmin = 73.42927867051351 
+            xmax = 73.63459940137385 
+            text = "1" 
+        intervals [24]:
+            xmin = 73.63459940137385 
+            xmax = 100.98150313442446 
+            text = "" 
+        intervals [25]:
+            xmin = 100.98150313442446 
+            xmax = 101.10785435341543 
+            text = "2" 
+        intervals [26]:
+            xmin = 101.10785435341543 
+            xmax = 123.00758670180997 
+            text = "" 
+        intervals [27]:
+            xmin = 123.00758670180997 
+            xmax = 123.12130279890185 
+            text = "2" 
+        intervals [28]:
+            xmin = 123.12130279890185 
+            xmax = 145.82065508488398 
+            text = "" 
+        intervals [29]:
+            xmin = 145.82065508488398 
+            xmax = 146.19970874185688 
+            text = "2" 
+        intervals [30]:
+            xmin = 146.19970874185688 
+            xmax = 170.18401733718676 
+            text = "" 
+        intervals [31]:
+            xmin = 170.18401733718676 
+            xmax = 170.3514327023498 
+            text = "2" 
+        intervals [32]:
+            xmin = 170.3514327023498 
+            xmax = 176.44002083333334 
+            text = "" 

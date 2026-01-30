@@ -1,0 +1,82 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 166.97469387755103 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "creaky" 
+        xmin = 0 
+        xmax = 166.97469387755103 
+        intervals: size = 17 
+        intervals [1]:
+            xmin = 0 
+            xmax = 32.66547165374445 
+            text = "m" 
+        intervals [2]:
+            xmin = 32.66547165374445 
+            xmax = 32.861801056791506 
+            text = "c" 
+        intervals [3]:
+            xmin = 32.861801056791506 
+            xmax = 50.04153152107584 
+            text = "m" 
+        intervals [4]:
+            xmin = 50.04153152107584 
+            xmax = 51.7804490909212 
+            text = "c" 
+        intervals [5]:
+            xmin = 51.7804490909212 
+            xmax = 54.21637105904241 
+            text = "m" 
+        intervals [6]:
+            xmin = 54.21637105904241 
+            xmax = 56.92758662493036 
+            text = "c" 
+        intervals [7]:
+            xmin = 56.92758662493036 
+            xmax = 92.51720693280508 
+            text = "m" 
+        intervals [8]:
+            xmin = 92.51720693280508 
+            xmax = 92.68548927827398 
+            text = "c" 
+        intervals [9]:
+            xmin = 92.68548927827398 
+            xmax = 97.9812489824668 
+            text = "m" 
+        intervals [10]:
+            xmin = 97.9812489824668 
+            xmax = 99.39295088056707 
+            text = "c" 
+        intervals [11]:
+            xmin = 99.39295088056707 
+            xmax = 106.55046967236275 
+            text = "m" 
+        intervals [12]:
+            xmin = 106.55046967236275 
+            xmax = 106.9618265168423 
+            text = "c" 
+        intervals [13]:
+            xmin = 106.9618265168423 
+            xmax = 108.01748410025719 
+            text = "m" 
+        intervals [14]:
+            xmin = 108.01748410025719 
+            xmax = 110.67260555098882 
+            text = "c" 
+        intervals [15]:
+            xmin = 110.67260555098882 
+            xmax = 163.34316938104163 
+            text = "m" 
+        intervals [16]:
+            xmin = 163.34316938104163 
+            xmax = 163.5722203512632 
+            text = "c" 
+        intervals [17]:
+            xmin = 163.5722203512632 
+            xmax = 166.97469387755103 
+            text = "m" 

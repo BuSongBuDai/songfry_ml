@@ -1,0 +1,19 @@
+# 气泡音检测项目依赖
+
+# 核心依赖
+numpy>=1.20.0
+scipy>=1.7.0
+librosa>=0.9.0
+scikit-learn>=1.0.0
+
+# TextGrid 解析
+textgrid>=1.5
+
+# 音频处理
+soundfile>=0.10.0
+
+# 可选：进度条
+tqdm>=4.60.0
+
+# 可选：图像特征（用于 --feature_mode image）
+scikit-image>=0.19.0

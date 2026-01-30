@@ -1,0 +1,52 @@
+﻿# ========================
+# 项目专用 .gitignore 配置
+# ========================
+
+# IDE 和编辑器文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.python-version
+
+# 虚拟环境
+env/
+venv/
+ENV/
+
+# 数据文件（大文件使用 Git LFS）
+data*/
+data2/
+data3/
+data4/
+pitch/
+models/
+*.zip
+*.tar.gz
+
+# 音频文件（大文件）
+*.wav
+*.mp3
+*.flac
+*.aac
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志文件
+*.log
+logs/
+
+# 测试临时文件
+test_*
+temp/
+tmp/

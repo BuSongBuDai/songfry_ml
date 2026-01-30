@@ -1,0 +1,126 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 211.59183673469389 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "creaky" 
+        xmin = 0 
+        xmax = 211.59183673469389 
+        intervals: size = 28 
+        intervals [1]:
+            xmin = 0 
+            xmax = 19.438419035895762 
+            text = "" 
+        intervals [2]:
+            xmin = 19.438419035895762 
+            xmax = 33.543111057144074 
+            text = "" 
+        intervals [3]:
+            xmin = 33.543111057144074 
+            xmax = 33.66603918395357 
+            text = "1" 
+        intervals [4]:
+            xmin = 33.66603918395357 
+            xmax = 37.455003036280935 
+            text = "" 
+        intervals [5]:
+            xmin = 37.455003036280935 
+            xmax = 37.787383791973305 
+            text = "1" 
+        intervals [6]:
+            xmin = 37.787383791973305 
+            xmax = 67.18266168834565 
+            text = "" 
+        intervals [7]:
+            xmin = 67.18266168834565 
+            xmax = 67.31437039564153 
+            text = "1" 
+        intervals [8]:
+            xmin = 67.31437039564153 
+            xmax = 86.70671622816948 
+            text = "" 
+        intervals [9]:
+            xmin = 86.70671622816948 
+            xmax = 86.9077201408129 
+            text = "1" 
+        intervals [10]:
+            xmin = 86.9077201408129 
+            xmax = 93.49920808809988 
+            text = "" 
+        intervals [11]:
+            xmin = 93.49920808809988 
+            xmax = 93.61335563442297 
+            text = "1" 
+        intervals [12]:
+            xmin = 93.61335563442297 
+            xmax = 103.49889501460639 
+            text = "" 
+        intervals [13]:
+            xmin = 103.49889501460639 
+            xmax = 103.70691069164435 
+            text = "1" 
+        intervals [14]:
+            xmin = 103.70691069164435 
+            xmax = 123.59252875961867 
+            text = "" 
+        intervals [15]:
+            xmin = 123.59252875961867 
+            xmax = 123.80054443665662 
+            text = "1" 
+        intervals [16]:
+            xmin = 123.80054443665662 
+            xmax = 144.35355477562263 
+            text = "" 
+        intervals [17]:
+            xmin = 144.35355477562263 
+            xmax = 144.51949986629336 
+            text = "1" 
+        intervals [18]:
+            xmin = 144.51949986629336 
+            xmax = 148.72848939146013 
+            text = "" 
+        intervals [19]:
+            xmin = 148.72848939146013 
+            xmax = 148.91288158167438 
+            text = "1" 
+        intervals [20]:
+            xmin = 148.91288158167438 
+            xmax = 154.01155275254112 
+            text = "" 
+        intervals [21]:
+            xmin = 154.01155275254112 
+            xmax = 154.12841549245007 
+            text = "1" 
+        intervals [22]:
+            xmin = 154.12841549245007 
+            xmax = 164.34468333782422 
+            text = "" 
+        intervals [23]:
+            xmin = 164.34468333782422 
+            xmax = 164.50829117369676 
+            text = "1" 
+        intervals [24]:
+            xmin = 164.50829117369676 
+            xmax = 192.8489995005566 
+            text = "" 
+        intervals [25]:
+            xmin = 192.8489995005566 
+            xmax = 192.9807082078525 
+            text = "1" 
+        intervals [26]:
+            xmin = 192.9807082078525 
+            xmax = 195.5159694532471 
+            text = "" 
+        intervals [27]:
+            xmin = 195.5159694532471 
+            xmax = 195.75436944266136 
+            text = "1" 
+        intervals [28]:
+            xmin = 195.75436944266136 
+            xmax = 211.59183673469389 
+            text = "" 

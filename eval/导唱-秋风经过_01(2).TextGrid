@@ -1,0 +1,66 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 3.4289375 
+tiers? <exists> 
+size = 1 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "pred-creaky" 
+        xmin = 0 
+        xmax = 3.4289375 
+        intervals: size = 13 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.5884913702709103 
+            text = "m" 
+        intervals [2]:
+            xmin = 0.5884913702709103 
+            xmax = 0.782915744472942 
+            text = "c" 
+        intervals [3]:
+            xmin = 0.782915744472942 
+            xmax = 1.2314696156634564 
+            text = "m" 
+        intervals [4]:
+            xmin = 1.2314696156634564
+            xmax = 1.4871300132362069 
+            text = "c" 
+        intervals [5]:
+            xmin = 1.4871300132362069 
+            xmax = 1.4901918144047428 
+            text = "m" 
+        intervals [6]:
+            xmin = 1.4901918144047428 
+            xmax = 1.6999251944494542 
+            text = "m" 
+        intervals [7]:
+            xmin = 1.6999251944494542 
+            xmax = 1.8897568668986822 
+            text = "m"
+        intervals [8]:
+            xmin = 1.8897568668986822 
+            xmax = 2.2372712995275106 
+            text = "m" 
+        intervals [9]:
+            xmin = 2.2372712995275106 
+            xmax = 3 
+            text = "m" 
+        intervals [10]:
+            xmin = 3 
+            xmax = 3.23 
+            text = "m" 
+        intervals [11]:
+            xmin = 3.23 
+            xmax = 3.375 
+            text = "m" 
+        intervals [12]:
+            xmin = 3.375 
+            xmax = 3.4250000000000003 
+            text = "m" 
+        intervals [13]:
+            xmin = 3.4250000000000003 
+            xmax = 3.4289375 
+            text = "" 
